@@ -11,15 +11,16 @@ Items you will need:
 Right, so now some backstory. Barbacoa is a special type of meat, mostly made from pork but can be from cows too if you have nothing else.   
 It is kind of like BBQ- the type you cook in the ground overnight. The way TacoCraft adds barbacoa is you first wrap four slices of either Steak or Porkchops with a Penca and put them into a hole in an open pot for 5 minutes, in which the ground above will dry up and you will have coarse dirt over the pot. Now you click the open pot and get your cooked pencas, right click to open them, and now you have barbacoa!  
   
+This is how you get closed pencas: You placed down the "Penca." It will look like a flat disc of leves. After this, you need to put at least 4 meats of either Steak or Chops, in which after you will click with an empty hand to close the penca. You will get a closed penca.
 
-After you get your closed pencas, this is how to use the open pot, with images!  
+After you get TWO closed pencas, this is how to use the open pot, with images!  
 Start with a 3x3x3 hole on flat ground:  
 ![](https://i.ibb.co/F64msJ0/2021-03-26-19-49-04.png)
 Then, place a campfire in the middle.
 ![](https://i.ibb.co/j8vTd7g/2021-03-26-19-49-16.png)
 Build up walls around the cobblestone like so.
 ![](https://i.ibb.co/WBf5kJD/2021-03-26-19-49-30.png)
-Place your open pot over the campfire, and then put your closed pencas in it.
+Place your open pot over the campfire, and then put TWO closed pencas in it and right click it with an empty hand. Otherwise, it won't work. 
 ![](https://i.ibb.co/rcC50kp/2021-03-26-19-49-49.png)
 Now cover with dirt.
 ![](https://i.ibb.co/sPjHZ13/2021-03-26-19-50-06.png)
