@@ -20,10 +20,12 @@ Then, place a campfire in the middle.
 ![](https://i.ibb.co/j8vTd7g/2021-03-26-19-49-16.png)
 Build up walls around the cobblestone like so.
 ![](https://i.ibb.co/WBf5kJD/2021-03-26-19-49-30.png)
-Place your open pot over the campfire, and then put TWO closed pencas in it and right click it with an empty hand. Otherwise, it won't work. 
+Place your open pot over the campfire, and then put TWO closed pencas in it AND RIGHT CLICK IT WITH AN EMPTY HAND. Otherwise, it won't work. 
 ![](https://i.ibb.co/rcC50kp/2021-03-26-19-49-49.png)
 Now cover with dirt.
 ![](https://i.ibb.co/sPjHZ13/2021-03-26-19-50-06.png)
+TO ENSURE IT IS WORKING, LOOK FOR THE TINY SMOKE PARTICLES COMING OUT.
+![](https://i.ibb.co/KD2tqLf/2021-06-27-23-27-57.png)
 Now wait! It will take some time to cook (5 minutes) so you will be wanting to do something (maybe cook tortillas ;).  
 You will know it is ready because dirt above the pot will turn into coarse dirt, signaling the right amount of smoke has passed through the open pot and it is ready to come out.   
  
